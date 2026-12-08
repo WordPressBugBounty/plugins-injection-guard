@@ -1,21 +1,21 @@
 ﻿=== Injection Guard ===
 Contributors: fahadmahmood, invoicepress
-Tags: security, anti-hacking, sql injection, firewall, wordpress security
+Tags: security, firewall, sql injection, query string, login audit
 Requires at least: 5.3
 Tested up to: 7.1
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Blocks malicious and unknown query-string requests, detects injection attempts, and audits user capabilities and sessions.
+Blocks malicious query-string requests, detects SQL and script injection attempts, and audits user capabilities and login sessions.
 
 == Description ==
 **Author:** [Fahad Mahmood](https://www.androidbubbles.com/contact)  
 **Project URI:** <https://www.androidbubbles.com/extends/wordpress/plugins/injection-guard>  
 **License:** GPL v2 or later
 
-Injection Guard is a WordPress plugin designed to block malicious query string attacks and suspicious URL parameters. It logs all incoming attempts, blocks harmful parameters, and adds extra security intelligence to your WordPress admin—like user session tracking and capability audit.
+Injection Guard protects your site from malicious query-string attacks and suspicious URL parameters. It logs unknown parameters, blocks the harmful ones, and adds security insight to your WordPress admin, such as user session tracking and a capability audit.
 
 The plugin uses the `ig_` prefix for database keys and functions, follows WordPress coding standards, and supports multiple languages. It's compatible with pretty permalinks and helps in securing your site from automated bots and manual attacks.
 
@@ -87,6 +87,9 @@ Yes. Use the plugin support tab or contact the author via the provided link.
 5. Capability audit screen with suspicious flagging
 
 == Changelog ==
+= 1.4.1 =
+* Improved the readme wording and plugin description; the short description is now under 150 characters.
+* Updated the readme tags to five relevant ones: security, firewall, sql injection, query string, login audit.
 = 1.4.0 =
 * Tested up to WordPress 7.1.
 * New: attack-signature scan of query strings (off / record / block).
@@ -148,6 +151,8 @@ Yes. Use the plugin support tab or contact the author via the provided link.
 * Releasing with WP Mechanic free help feature.
 
 == Upgrade Notice ==
+= 1.4.1 =
+Clearer plugin description and updated metadata for WordPress.org. No functional changes, so updating is safe at any time.
 = 1.4.0 =
 Fixes request logging for visitors, hardens input handling and the log size, removes an unsafe debug export, and adds a signature scan, blocked-requests list and new settings. Tested up to WordPress 7.1.
 = 1.3.0 =

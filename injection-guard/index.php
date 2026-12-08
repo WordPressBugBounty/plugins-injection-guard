@@ -2,8 +2,8 @@
 /*
 	Plugin Name: Injection Guard
 	Plugin URI: https://www.androidbubbles.com/extends/wordpress/plugins/injection-guard
-	Description: Blocks unauthorized and irrelevant query string requests by redirecting them to a safe error page, enhancing security without bloating your site.
-	Version: 1.4.0
+	Description: Blocks malicious query-string requests, detects SQL and script injection attempts, and audits user capabilities and login sessions.
+	Version: 1.4.1
 	Requires at least: 5.3
 	Requires PHP: 7.2
 	Author: Fahad Mahmood
@@ -26,7 +26,7 @@
 	along with this software. If not, see https://www.gnu.org/licenses/gpl-2.0.html
 */
 
-	if ( ! defined( 'IG_VERSION' ) ) define( 'IG_VERSION', '1.4.0' );
+	if ( ! defined( 'IG_VERSION' ) ) define( 'IG_VERSION', '1.4.1' );
 	if ( ! defined( 'IG_DIR' ) )     define( 'IG_DIR', plugin_dir_path( __FILE__ ) );
 
 	include_once( IG_DIR . 'functions.php' );
